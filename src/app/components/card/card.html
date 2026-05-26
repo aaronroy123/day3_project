@@ -1,0 +1,17 @@
+<div class="container my-5">
+  <h2 class="text-center mb-5 fw-bold text-dark font-monospace">Kerala Ministers</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    @for (minister of ministers; track minister.name) {
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-white hover-card">
+          <img [src]="minister.image" class="card-img-top img-fluid" [alt]="minister.name" style="height: 280px; object-fit: cover;">
+          <div class="card-body p-4 text-center">
+            <h5 class="card-title fw-bold text-capitalize text-dark mb-2">{{ minister.name }}</h5>
+            <p class="card-text text-muted mb-3">Honorable Minister of Kerala</p>
+            <a routerLink="/ministers" class="btn btn-outline-primary rounded-pill px-4 btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
